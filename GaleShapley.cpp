@@ -4,7 +4,7 @@
 
 using namespace std;
 
-vector<int> GS(vector<vector<int>> M, vector<vector<int>> W) {
+vector<int> GS(const vector<vector<int>>& M, const vector<vector<int>>& W) {
     int n = M.size();
     queue<int> fm;
     vector<int> wm (n, -1);
